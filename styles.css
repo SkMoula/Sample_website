@@ -1,0 +1,98 @@
+.one{
+    width: 100%;
+    height: 100px;
+    /* border: 2px solid; */
+    margin-bottom: 10px;
+    display: inline-flex;
+        }
+.logo{
+    width: 30%;
+    /* border: 2px solid red; */
+    height: 100px;
+}
+#logo{
+    margin-left: 120px;
+    margin-top: 10px;
+    width: 20%;
+    height: 80px;
+}
+.navbar{
+    width: 70%;
+    /* border: 2px solid green; */
+    height: 100px;
+   
+}
+#navbar{
+    list-style-type:none;
+    display: inline-flex;
+     margin-top: 30px;
+    margin-left: 30px;
+}
+#navbar li a{
+    text-decoration: none;
+    padding-right:50px;
+    color: blue;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+/* **********************second-one ******************************************** */
+.second-one{
+    width: 100%;
+    height: 400px;
+    border: 3px solid green;
+    /* background-image: linear-gradient(to bottom, aquamarine, #ff00d0); */
+    /* background-image: linear-gradient(to top, rgb(2, 117, 78), #ff00d0); */
+    /* background-image: linear-gradient(to left, rgb(2, 117, 4), #00eaff); */
+    /* background-image: linear-gradient(to bottom right, rgb(125, 6, 6), rgb(37, 102, 136)); */
+    /* background-image: radial-gradient(circle rgb(188, 11, 11), rgb(0, 255, 213), rgb(38, 210, 38)); */
+    /* background-image: radial-gradient(circle, rgb(180, 18, 18), rgb(251, 251, 4), rgb(45, 231, 45)); */
+     background-image: conic-gradient(rgb(19, 39, 111), rgb(47, 178, 27), rgb(26, 116, 164), rgba(255, 238, 45, 0.772), rgb(236, 9, 160));
+}
+/* *************************Second Division****************************************** */
+h2{
+    text-align: center;
+}
+#ab{
+    width: 100%;
+    height: 300px;
+    
+}
+#serv{
+    width: 100%;
+    height: 300px;
+}
+#content{
+    font-size: 18px;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+/* *******************Products******************************** */
+#pr{
+    font-size: 40px;
+     font-family: Verdana, Geneva, Tahoma, sans-serif;
+     color: red;;
+}
+#pizza, #burger, #br, #sand{
+    width: 100%;
+    height: 200px;
+}
+h3{
+    color: darkslateblue;
+    text-align: center;
+    font-size: 25px;
+}
+/* *****************Footer Menu ***************************************** */
+footer{
+    padding-top: 20px;;
+}
+.footer-menu{
+    display: inline-flex;
+    list-style-type: none;
+    
+}
+.footer-menu li a {
+    text-decoration: none;
+    color: white;
+    padding-right: 150px;
+   
+}
